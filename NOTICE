@@ -1,0 +1,20 @@
+Gladys Sankéo Perpignan integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Sankéo, the bus network of Perpignan Méditerranée Métropole,
+published on https://transport.data.gouv.fr/datasets/gtfs-sankeo (both
+served by the Mecatran platform, with the public key of the dataset) under
+the Licence Ouverte 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Sankéo,
+Perpignan Méditerranée Métropole. The widgets show the source (Sankéo) and
+the time of each reading. The files under test/fixtures are extracts of
+these data, reduced, kept under the Licence Ouverte 2.0.
+
+The logo on cover.jpg and docs/assets/cover.svg is the logo of Sankéo; the
+marks belong to Perpignan Méditerranée Métropole.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Sankéo or Perpignan Méditerranée Métropole.

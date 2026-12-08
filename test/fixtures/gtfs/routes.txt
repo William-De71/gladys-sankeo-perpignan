@@ -1,0 +1,175 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color,route_sort_order
+1,Sankéo,1,St-Féliu d'Avall <> Le Soler <> Orfila / Roseraie,3,86569e,FFFFFF,0
+2EX,Sankéo,2EX,Corneilla <> Gare Routière,3,53c4f1,FFFFFF,1
+2,Sankéo,2,Corneilla/St-Estève <> Saleilles/Villeneuve-Raho,3,53c4f1,FFFFFF,2
+3EX,Sankéo,3EX,Canet <> Catalogne,3,e37f08,FFFFFF,3
+3,Sankéo,3,Canet Sud <> Gare TGV,3,e37f08,FFFFFF,4
+4EX,Sankéo,4EX,Canohès <> Toulouges <> Catalogne,3,faca00,000000,5
+4,Sankéo,4,Caratg <> Canohès <> Bompas <> Torreilles Plage,3,faca00,000000,6
+5EX,Sankéo,5EX,Ste-Marie <> Villelongue <> Catalogne,3,65a6db,FFFFFF,7
+5,Sankéo,5,Ste-Marie Plage <> Bompas <> Gare TGV,3,65a6db,FFFFFF,8
+6EX,Sankéo,6EX,Baixas <> Peyrestortes <> Catalogne,3,006633,FFFFFF,9
+6,Sankéo,6,Baixas <> Aéroport <> Gare TGV,3,006633,FFFFFF,10
+7,Sankéo,7,Diderot <> Parc des Sports,3,d0aad0,FFFFFF,11
+8,Sankéo,8,Cabestany <> Catalogne,3,ea5284,FFFFFF,12
+9EX,Sankéo,9EX,Espira de l'Agly <> Rivesaltes <> Gare Routière,3,672d87,FFFFFF,13
+9,Sankéo,9,Vingrau <> Languedoc <> Gare Routière,3,672d87,FFFFFF,14
+10,Sankéo,10,Le Barcarès <> Languedoc <> Gare TGV,3,6ea2d7,FFFFFF,15
+11,Sankéo,11,St-Laurent-de-la-Salanque <> Gare TGV,3,8ec479,FFFFFF,16
+12EX,Sankéo,12EX,Torreilles <> Bompas <> Catalogne,3,8ec479,FFFFFF,17
+15,Sankéo,15,Castillet <> Pollestres,3,8ec479,FFFFFF,18
+16,Sankéo,16,Cap Roussillon <> Rivesaltes <> Languedoc,3,d0aad0,FFFFFF,19
+17,Sankéo,17,Cassagnes <> Estagel,3,53c4f1,FFFFFF,20
+18,Sankéo,18,Baixas <> Calce,3,9bc31b,FFFFFF,21
+19,Sankéo,19,Opoul <> Rivesaltes <> Gare Routière,3,ee7103,FFFFFF,22
+20,Sankéo,20,Gare Routière <> Llupia,3,15a565,FFFFFF,23
+21,Sankéo,21,Rivesaltes <> Espace Entreprises <> Gare TGV,3,15a565,FFFFFF,24
+22,Sankéo,22,Canet Plage <> St-Nazaire <> Massilia,3,15a565,FFFFFF,25
+23,Sankéo,23,Gare Routière <> Canohès,3,15a565,FFFFFF,26
+24,Sankéo,24,La Lunette <> Parc des Sports <> Picasso/Massilia,3,15a565,FFFFFF,27
+25,Sankéo,25,Catalogne <> Bois des Pins,3,943471,FFFFFF,28
+26,Sankéo,26,Lycée Maillol <> Chefdebien,3,15a565,FFFFFF,29
+A,Sankéo,A,Languedoc <> Parc des Sports > Tecnosud 2,3,d71016,FFFFFF,30
+B,Sankéo,B,Roseraie <> Cité St-Assiscle,3,414d9c,FFFFFF,31
+C,Sankéo,C,Sankeo <> Flandres Dunkerque,3,329937,FFFFFF,32
+D,Sankéo,D,Bas Vernet <> Baillat / Tourné,3,ed7402,FFFFFF,33
+NCAN,Sankéo,NCAN,Canet Sud <> Vert Vallon,3,1887c9,FFFFFF,34
+NCDV,Sankéo,NCDV,Navette Coeur de Ville,3,e6007e,FFFFFF,35
+NCMI,Sankéo,NCMI,Parking Universitaire <> Campus Mailly,3,fab200,FFFFFF,36
+NCSU,Sankéo,NCSU,Navette Cimetière Sud,3,a06a1a,FFFFFF,37
+NITB,Sankéo,NITB,Cité Universitaire <> Castillet,3,232259,FFFFFF,38
+2P1,Sankéo_scol,2P1,Ecole LEON BLUM - PERPIGNAN,3,00A7D4,,1000
+3P11,Sankéo_scol,3P11,Ecole LES MYOSOTIS et JEAN MERMOZ - CANET,3,00A7D4,,1001
+3P22,Sankéo_scol,3P22,Ecole LES MYOSOTIS et JEAN MERMOZ - CANET,3,00A7D4,,1002
+3P33,Sankéo_scol,3P33,Ecole PIERRE et MARIE CURIE ET PAQUERETTE - CANET,3,00A7D4,,1003
+5P11,Sankéo_scol,5P11,Ecole JULES FERRY - SAINTE MARIE,3,00A7D4,,1004
+5P22,Sankéo_scol,5P22,Ecole CHARLES PERRAULT - SAINTE MARIE,3,00A7D4,,1005
+8P1,Sankéo_scol,8P1,Ecole LUDOVIC MASSE - PERPIGNAN,3,00A7D4,,1006
+9P1,Sankéo_scol,9P1,Ecole VINGRAU - TAUTAVEL   RPI,3,00A7D4,,1007
+10P2,Sankéo_scol,10P2,Ecole JEAN MOULIN - LE BARCARES,3,00A7D4,,1008
+10P4,Sankéo_scol,10P4,Ecole JEAN MOULIN - LE BARCARES,3,00A7D4,,1009
+12P1,Sankéo_scol,12P1,Ecole CHARLES PERRAULT et JULES VERNE - TORREILLES,3,00A7D4,,1010
+17P1,Sankéo_scol,17P1,Ecole de LATOUR DE FRANCE,3,00A7D4,,1011
+17P2,Sankéo_scol,17P2,Ecole de LATOUR DE FRANCE et ESTAGEL,3,00A7D4,,1012
+20P1,Sankéo_scol,20P1,Ecoles NYLS ET PONTEILLA,3,00A7D4,,1013
+20P2,Sankéo_scol,20P2,Ecoles NYLS ET PONTEILLA,3,00A7D4,,1014
+23P1,Sankéo_scol,23P1,Ecole BLAISE PASCAL - PERPIGNAN,3,00A7D4,,1015
+100,Sankéo_scol,100,Baho - Lycée BON SECOURS / MARILLAC,3,00A7D4,,1016
+101,Sankéo_scol,101,Baho - Collège LE RIBERAL,3,00A7D4,,1017
+103,Sankéo_scol,103,Baixas - Collège JOFFRE,3,00A7D4,,1018
+104,Sankéo_scol,104,Baixas - Collège LE RIBERAL,3,00A7D4,,1019
+105,Sankéo_scol,105,Baixas - Collège LE RIBERAL,3,00A7D4,,1020
+107,Sankéo_scol,107,Bompas - Lycée LURCAT/Coll CAMUS,3,00A7D4,,1021
+108,Sankéo_scol,108,Bompas - ST-LOUIS-DE-GONZAGUE,3,00A7D4,,1022
+109,Sankéo_scol,109,Bompas - Collège CÔTE RADIEUSE,3,00A7D4,,1023
+110,Sankéo_scol,110,Bompas - Collège MERMOZ,3,00A7D4,,1024
+112,Sankéo_scol,112,Saleilles - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1025
+114,Sankéo_scol,114,Canet - Collège CÔTE RADIEUSE,3,00A7D4,,1026
+115,Sankéo_scol,115,Canet - Collège CÔTE RADIEUSE,3,00A7D4,,1027
+116,Sankéo_scol,116,Canet - Collège CASALS,3,00A7D4,,1028
+117,Sankéo_scol,117,Canohès - Gare Routière,3,00A7D4,,1029
+118,Sankéo_scol,118,Pollestres - Collège MAINTENON,3,00A7D4,,1030
+120,Sankéo_scol,120,Espira-de-l'Agly - Collège JOLIOT-CURIE,3,00A7D4,,1031
+122,Sankéo_scol,122,Espira-de-l'Agly - Collège JOFFRE,3,00A7D4,,1032
+123,Sankéo_scol,123,Estagel - Gare Routière,3,00A7D4,,1033
+125,Sankéo_scol,125,Estagel - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1034
+126,Sankéo_scol,126,Le Barcarès - Gare Routière,3,00A7D4,,1035
+127,Sankéo_scol,127,Le Barcarès - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1036
+128,Sankéo_scol,128,Le Barcarès - Loge de Mer,3,00A7D4,,1037
+129,Sankéo_scol,129,Le Barcarès - LEPA CFA SIMON (Lycée Agricole),3,00A7D4,,1038
+130,Sankéo_scol,130,Le Barcarès - Collège MERMOZ,3,00A7D4,,1039
+131,Sankéo_scol,131,Le Barcarès - Collège MERMOZ,3,00A7D4,,1040
+132,Sankéo_scol,132,Toulouges - Lycée BON SECOURS / ARAGO,3,00A7D4,,1041
+133,Sankéo_scol,133,Le Soler - Gare Routière,3,00A7D4,,1042
+134,Sankéo_scol,134,Le Soler - Lycée BON SECOURS / MARILLAC,3,00A7D4,,1043
+135,Sankéo_scol,135,St-Féliu-d'Avall - Lycée BON SECOURS,3,00A7D4,,1044
+136,Sankéo_scol,136,Corneilla-la-Rivière - Lycée BON SECOURS / ARAGO,3,00A7D4,,1045
+137,Sankéo_scol,137,Le Soler  - Collège VERNE,3,00A7D4,,1046
+138,Sankéo_scol,138,Le Soler - Collège LE RIBERAL,3,00A7D4,,1047
+139,Sankéo_scol,139,Llupia - Lycée FRANCOIS ARAGO,3,00A7D4,,1048
+141,Sankéo_scol,141,Pézilla-la-Rivière - Lycée MAILLOL,3,00A7D4,,1049
+142,Sankéo_scol,142,Pézilla-la-Rivière - Lycée MAILLOL,3,00A7D4,,1050
+143,Sankéo_scol,143,Pézilla-la-Rivière - Collège VERNE,3,00A7D4,,1051
+144,Sankéo_scol,144,Pézilla-la-Rivière - Collège VERNE,3,00A7D4,,1052
+145,Sankéo_scol,145,Villeneuve-la-Rivière - Collège VERNE,3,00A7D4,,1053
+146,Sankéo_scol,146,Pézilla-la-Rivière - Collège VERNE,3,00A7D4,,1054
+148,Sankéo_scol,148,Pollestres - Lycée FRANCOIS ARAGO,3,00A7D4,,1055
+149,Sankéo_scol,149,Canohès - Collège MAINTENON,3,00A7D4,,1056
+150,Sankéo_scol,150,Llupia - Lycée PABLO PICASSO,3,00A7D4,,1057
+152,Sankéo_scol,152,Pollestres - Collège FRANCOIS MITTERRAND,3,00A7D4,,1058
+154,Sankéo_scol,154,Le Soler - Gare Routière,3,00A7D4,,1059
+155,Sankéo_scol,155,Canohès - Collège FRANCOIS MITTERRAND,3,00A7D4,,1060
+156,Sankéo_scol,156,Canohès - Collège FRANCOIS MITTERRAND,3,00A7D4,,1061
+157,Sankéo_scol,157,Ponteilla - Lycée FRANCOIS ARAGO,3,00A7D4,,1062
+158,Sankéo_scol,158,Ponteilla - Collège Pompeu Fabra,3,00A7D4,,1063
+159,Sankéo_scol,159,Loge de Mer - St-Laurent-de-la-Salanque,3,00A7D4,,1064
+161,Sankéo_scol,161,Rivesaltes - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1065
+162,Sankéo_scol,162,Rivesaltes - Lycée MAILLOL,3,00A7D4,,1066
+163,Sankéo_scol,163,Rivesaltes - Lycée MAILLOL,3,00A7D4,,1067
+165,Sankéo_scol,165,Saleilles - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1068
+167,Sankéo_scol,167,Saleilles - Collège CASALS,3,00A7D4,,1069
+168,Sankéo_scol,168,Saleilles - Collège CASALS,3,00A7D4,,1070
+169,Sankéo_scol,169,Saleilles - Collège CASALS,3,00A7D4,,1071
+170,Sankéo_scol,170,Loge de Mer - St-Laurent-de-la-Salanque,3,00A7D4,,1072
+171,Sankéo_scol,171,Perpignan Catalunya - Collège SEVIGNE,3,00A7D4,,1073
+172,Sankéo_scol,172,Perpignan Pascot - Collège SEVIGNE,3,00A7D4,,1074
+173,Sankéo_scol,173,Pollestres - Collège SEVIGNE,3,00A7D4,,1075
+174,Sankéo_scol,174,St-Estève - Lycée MAILLOL,3,00A7D4,,1076
+175,Sankéo_scol,175,St-Estève - Collège N-D DES ANGES,3,00A7D4,,1077
+176,Sankéo_scol,176,St-Estève - Lycée BON SECOURS / MARILLAC,3,00A7D4,,1078
+177,Sankéo_scol,177,Baho - Lycée MAILLOL,3,00A7D4,,1079
+178,Sankéo_scol,178,St-Estève - Lycée MAILLOL,3,00A7D4,,1080
+179,Sankéo_scol,179,La Bressola del Monestir - Collège Pompeu Fabra,3,00A7D4,,1081
+180,Sankéo_scol,180,St-Féliu-d'Avall - Gare Routière,3,00A7D4,,1082
+181,Sankéo_scol,181,Saint-Hippolyte - Lycée LURCAT / Coll CAMUS,3,00A7D4,,1083
+182,Sankéo_scol,182,Saint-Hippolyte - Loge de Mer,3,00A7D4,,1084
+183,Sankéo_scol,183,Saint-Hippolyte - Collège MERMOZ,3,00A7D4,,1085
+184,Sankéo_scol,184,Saint-Hippolyte - Collège MERMOZ,3,00A7D4,,1086
+185,Sankéo_scol,185,Saint-Laurent-de-la-Salanque - Gare Routière,3,00A7D4,,1087
+186,Sankéo_scol,186,Saint-Laurent-de-la-Salanque - Sacré Coeur,3,00A7D4,,1088
+187,Sankéo_scol,187,Saint-Laurent-de-la-Salanque - Sacré Coeur,3,00A7D4,,1089
+188,Sankéo_scol,188,Saint-Laurent-de-la-Salanque - Loge de Mer,3,00A7D4,,1090
+189,Sankéo_scol,189,Saint-Laurent-de-la-Salanque - Loge de Mer,3,00A7D4,,1091
+190,Sankéo_scol,190,St-Nazaire - Collège CÔTE RADIEUSE,3,00A7D4,,1092
+191,Sankéo_scol,191,St-Nazaire - Collège CÔTE RADIEUSE,3,00A7D4,,1093
+192,Sankéo_scol,192,St-Nazaire - Collège JOFFRE,3,00A7D4,,1094
+193,Sankéo_scol,193,Sainte-Marie - Lycée LURCAT/Coll CAMUS,3,00A7D4,,1095
+194,Sankéo_scol,194,Sainte-Marie - ST-LOUIS-DE-GONZAGUE,3,00A7D4,,1096
+195,Sankéo_scol,195,Saint-Laurent-de-la-Salanque - Loge de Mer,3,00A7D4,,1097
+196,Sankéo_scol,196,Villelongue-de-la-Salanque - Collège CÔTE RADIEUSE,3,00A7D4,,1098
+197,Sankéo_scol,197,Sainte-Marie - Collège CÔTE RADIEUSE,3,00A7D4,,1099
+198,Sankéo_scol,198,Sainte-Marie - Collège CÔTE RADIEUSE,3,00A7D4,,1100
+200,Sankéo_scol,200,Torreilles - Loge de Mer,3,00A7D4,,1101
+201,Sankéo_scol,201,Torreilles - Collège MERMOZ,3,00A7D4,,1102
+202,Sankéo_scol,202,Torreilles - Collège MERMOZ,3,00A7D4,,1103
+203,Sankéo_scol,203,Villelongue-de-la-Salanque - Loge de Mer,3,00A7D4,,1104
+204,Sankéo_scol,204,Villelongue-de-la-Salanque - Collège CÔTE RADIEUSE,3,00A7D4,,1105
+206,Sankéo_scol,206,Villeneuve de la Raho - Lycée PABLO PICASSO,3,00A7D4,,1106
+207,Sankéo_scol,207,Villeneuve de la Raho - Collège MAINTENON,3,00A7D4,,1107
+208,Sankéo_scol,208,Loge de Mer - Torreilles,3,00A7D4,,1108
+209,Sankéo_scol,209,Villeneuve de la Raho - Jean Moulin,3,00A7D4,,1109
+210,Sankéo_scol,210,Pollestres - Collège MAINTENON,3,00A7D4,,1110
+211,Sankéo_scol,211,Le Soler - Pyrénées,3,00A7D4,,1111
+213,Sankéo_scol,213,Vingrau - Collège JOFFRE,3,00A7D4,,1112
+214,Sankéo_scol,214,Collège N-D DES ANGES - Vingrau,3,00A7D4,,1113
+215,Sankéo_scol,215,Vingrau - Collège JOLIOT-CURIE,3,00A7D4,,1114
+216,Sankéo_scol,216,Opoul - Collège N-D DES ANGES,3,00A7D4,,1115
+217,Sankéo_scol,217,Cabestany - Collège MAINTENON,3,00A7D4,,1116
+218,Sankéo_scol,218,La Bressola Haut Vernet - Canet La Bressola,3,00A7D4,,1117
+219,Sankéo_scol,219,Bois des Pins - Collège SEVIGNE,3,00A7D4,,1118
+220,Sankéo_scol,220,Cabestany-Saleilles-St Nazaire <> Rosa Luxemburg,3,00A7D4,,1119
+301,Sankéo_scol,301,Mercader <> Parc des Sports,3,00A7D4,,1120
+309,Sankéo_scol,309,Villeneuve de la Raho - Jean Moulin,3,00A7D4,,1121
+505,Sankéo_scol,505,Gare Routière - CFA TECNOSUD,3,00A7D4,,1122
+506,Sankéo_scol,506,Gare Routière - Lycée LURCAT / Coll CAMUS / PICASS,3,00A7D4,,1123
+507,Sankéo_scol,507,Gare Routière - Lycée PABLO PICASSO,3,00A7D4,,1124
+509,Sankéo_scol,509,Gare Routière - Loge de Mer,3,00A7D4,,1125
+510,Sankéo_scol,510,Gare Routière - Collège CASALS,3,00A7D4,,1126
+514,Sankéo_scol,514,Gare Routière - Lycée BON SECOURS / MARILLAC,3,00A7D4,,1127
+515,Sankéo_scol,515,Gare Routière - Collège MAINTENON,3,00A7D4,,1128
+517,Sankéo_scol,517,Gare Routière - Lycée SAINT-LOUIS DE GONZAGUE,3,00A7D4,,1129
+518,Sankéo_scol,518,Gare Routière - Lycée MAILLOL,3,00A7D4,,1130
+519,Sankéo_scol,519,Gare Routière - Lycée MAILLOL,3,00A7D4,,1131
+520,Sankéo_scol,520,Gare Routière - Collège N-D DES ANGES,3,00A7D4,,1132
+521,Sankéo_scol,521,Gare Routière - LEPA CFA SIMON (Lycée Agricole),3,00A7D4,,1133
+522,Sankéo_scol,522,Gare Routière - Lycée BON SECOURS / MARILLAC,3,00A7D4,,1134

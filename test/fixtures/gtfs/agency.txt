@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone
+Sankéo,Sankéo,https://www.sankeo.com/,Europe/Paris,fr,0800800370
+Sankéo_scol,Sankéo Scolaire,https://www.sankeo.com/,Europe/Paris,fr,0800800370

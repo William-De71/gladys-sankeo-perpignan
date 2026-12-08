@@ -1,0 +1,5 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date,service_name
+0_2,0,1,0,0,0,0,0,20261208,20261215,2026-12-08 → 12-15 (2 mar)
+1_3,0,0,1,0,0,0,0,20261209,20261216,2026-12-09 → 12-16 (2 mer)
+2609-HIV-26k16Hlv-L-Ma-J-V-00-0101000,0,1,0,1,0,0,0,20261203,20261215,"2026-12-03 → 12-15 (2 mar, 2 jeu)"
+SCO-2609-HIV-S26k30lv-L-Ma-J-V-00-1101100,1,1,0,1,1,0,0,20261201,20270702,"2026-11-30 → 2027-07-02 (23 lun, 25 mar, 24 jeu, 24 ven)"
